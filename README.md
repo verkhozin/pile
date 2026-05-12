@@ -6,7 +6,9 @@
 
 <p align="center">A radial pie menu for macOS — context menu rebuilt around motion, glow, and muscle memory.</p>
 
-![Pile in action](docs/demo.gif)
+<p align="center">
+  <img src="docs/demo.gif" alt="Pile in action" width="400" />
+</p>
 
 Press a hotkey and the pie blooms outward around the cursor. Hover a sector and it lights up with a neon ring, slides slightly outward, and shows its label after a short dwell. Click — or press the hotkey again — and the whole thing dissolves through a soft blur.
 
