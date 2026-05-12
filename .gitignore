@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# Xcode / SwiftPM build artefacts
+build/
+.build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+
+# The .xcodeproj is generated from project.yml via xcodegen.
+# Run `xcodegen` after cloning to produce it.
+*.xcodeproj/
+*.xcworkspace/
